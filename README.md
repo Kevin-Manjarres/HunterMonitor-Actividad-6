@@ -1,4 +1,4 @@
-# Hunter Monitor - Actividad 5
+# Hunter Monitor - Actividad 6
 
 Proyecto académico de mantenimiento de software y control de versiones colaborativo mediante Git y GitHub.
 
